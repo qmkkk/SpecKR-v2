@@ -1,0 +1,8 @@
+torch>=2.6
+torchvision>=0.21
+timm
+numpy
+scipy
+scikit-learn>=1.2
+tqdm
+pytest

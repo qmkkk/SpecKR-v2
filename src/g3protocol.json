@@ -1,0 +1,7 @@
+{
+  "primary": "CSB, 2 per class, 98% RBF capture, SW calibration, seeds 40-44, eigenvalue floor 1e-6, up to 20 doublings, stable ordering, lowest rho on ties.",
+  "secondary": "CIFAR-100: 10 per class. Global PCA: 99% explained variance. Controls at seed 40, linear and RFF at seeds 40-44.",
+  "bootstrap": "10000 seed 20261222 paired Poisson(1) cluster weights by SHA; secondary ID class clusters. Threshold index round(.05*weighted count). Dedup order train,val,NINCO before Places, first within official subset.",
+  "checkpoint": "OpenOOD cifar100 resnet18_32x32 v1.5 s0 best.ckpt, torchvision convnext_base and mobilenet_v2 IMAGENET1K_V1, SWAG E2E V1.",
+  "metrics": "ID positive. Macro average by dataset. FPR95 uses scores strictly above sorted ID score at zero-based index round(0.05 * N)."
+}
